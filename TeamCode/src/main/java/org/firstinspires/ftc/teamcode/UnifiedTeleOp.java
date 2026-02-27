@@ -596,14 +596,14 @@ public class UnifiedTeleOp extends LinearOpMode {
         }
     }
     private void liftArm(String a) {
-        if (a.equals("left")) armLeft.setPosition(0.4
+        if (a.equals("left")) armLeft.setPosition(0.15
         );
         if (a.equals("back")) armBack.setPosition(0.4);
         if (a.equals("right")) armRight.setPosition(0.45);
     }
 
     private void lowerArm(String a) {
-        if (a.equals("left")) armLeft.setPosition(.9);
+        if (a.equals("left")) armLeft.setPosition(.8);
         if (a.equals("back")) armBack.setPosition(1);
         if (a.equals("right")) armRight.setPosition(1);
     }
